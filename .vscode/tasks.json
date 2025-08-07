@@ -1,0 +1,50 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Launch Weather Dashboard Menu",
+			"type": "shell",
+			"command": "C:/Users/ANOOP/Documents/Code/Python/CodTech intern/API INTEGRATION AND DATA VISUALIZATION/.venv/Scripts/python.exe",
+			"args": ["launcher.py"],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Basic Dashboard",
+			"type": "shell",
+			"command": "C:/Users/ANOOP/Documents/Code/Python/CodTech intern/API INTEGRATION AND DATA VISUALIZATION/.venv/Scripts/python.exe",
+			"args": ["main.py"],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Advanced Multi-City Dashboard",
+			"type": "shell",
+			"command": "C:/Users/ANOOP/Documents/Code/Python/CodTech intern/API INTEGRATION AND DATA VISUALIZATION/.venv/Scripts/python.exe",
+			"args": ["advanced_dashboard.py"],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"problemMatcher": []
+		}
+	]
+}
